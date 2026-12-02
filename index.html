@@ -806,6 +806,12 @@
       .img-reveal { clip-path: none; opacity: 1; transition: none; }
       .footer__pagetop-line::after { animation: none; opacity: 0; }
     }
+    #winter-ginger { scroll-margin-top: 80px; }
+    .winter-news { max-width: 1320px; margin: auto; padding: clamp(36px, 6vw, 90px) clamp(20px, 5vw, 70px); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 60px); align-items: center; }
+    .winter-news img { width: 100%; height: auto; display: block; }
+    .winter-news h2 { font-size: clamp(1.55rem, 2.7vw, 2.6rem); line-height: 1.2; margin: 10px 0 18px; }
+    .winter-news p { margin: 12px 0 0; line-height: 1.7; }
+    @media (max-width: 760px) { .winter-news { grid-template-columns: 1fr; } }
   </style>
 
   <!-- Structured data for local search (Google Business / Maps) -->
@@ -982,6 +988,24 @@
       <div class="hero__scroll-line"></div>
     </div>
   </section>
+
+  <article class="winter-news" id="winter-ginger" aria-labelledby="winter-ginger-title">
+    <img src="images/products/custard-pudding/winter-ginger-20261202.webp" width="1484" height="1060" alt="黑糖薑母茶日式布丁 · Brown Sugar Ginger Pudding · 12.03 The Wai / 12.07 The ANGLE" loading="lazy">
+    <div>
+      <time datetime="2026-12-02">2026.12.02</time>
+      <h2 id="winter-ginger-title"><span class="lang-en">Winter Special | Brown Sugar Ginger Pudding</span><span class="lang-tc">冬季限定｜黑糖薑母茶日式布丁</span></h2>
+      <div class="lang-en">
+        <p>This Christmas, we’re serving our favourite winter drink by the spoonful. We’ve turned brown sugar ginger tea into little cups of Japanese pudding.</p>
+        <p>Fresh ginger juice gives it a gentle kick. Brown sugar and French cream from Elle &amp; Vire make each spoonful rich and silky. Love caramel? Dig right to the bottom for a little surprise.</p>
+        <p>Try it first at The Wai tomorrow (3 December). The ANGLE follows on 7 December.</p>
+      </div>
+      <div class="lang-tc">
+        <p>今年聖誕，我們把冬天最愛喝的黑糖薑母茶，做成了一杯杯的日式布丁。</p>
+        <p>我們將新鮮老薑磨出薑汁，拌入黑糖，以法國鐵塔頂級淡忌廉做基底。舀一口布丁，先是絲滑的奶香，接著才嚐到老薑微微的辣。若你也喜歡焦糖，第一匙就往杯底挖吧，保證你有驚喜喔！</p>
+        <p>明日（12 月 3 日）起，圍方 The Wai 門市率先發售。</p>
+      </div>
+    </div>
+  </article>
 
 
   <!-- ══════════════════════════════════════════
